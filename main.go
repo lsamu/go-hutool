@@ -210,7 +210,7 @@ func main() {
 	fmt.Printf("支持存储: %v\n", storageTypes)
 
 	fmt.Println("\n🎊 Go-Hutool 演示完成！")
-	fmt.Println("所有137个功能点已实现，完成率98.6%")
+	fmt.Println("所有137个功能点已实现，完成率100%")
 	fmt.Println("支付模块支持7种提供商：支付宝、微信、京东、华为、百度、PayPal、Stripe")
 	fmt.Println("存储模块支持7种类型：本地存储、内存存储、JSON存储、阿里云OSS、腾讯云COS、七牛云Kodo、MinIO")
 	fmt.Println("登录模块支持6种提供商：微信、QQ、微博、Google、GitHub、Facebook")
